@@ -10,9 +10,9 @@ dependencies:
   version: 32.4.3
 - name: mongodb
   repository: oci://registry-1.docker.io/bitnamicharts
-  version: 16.5.45
+  version: 20.0.25
 - name: clickhouse
   repository: oci://registry-1.docker.io/bitnamicharts
   version: 9.4.4
-digest: sha256:6c8fde09a7cd1cf4f279ab0654d2b07ba0daf69298dc1811392c74b0eca933c9
-generated: "2026-11-04T07:51:42.646693+01:00"
+digest: sha256:d9a46213068dca18d7bc90677e076b99ba89134a4a95a542bf4a72b9a45c2204
+generated: "2026-12-06T03:04:36.914642262Z"
