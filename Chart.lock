@@ -4,7 +4,7 @@ dependencies:
   version: 16.7.27
 - name: redis
   repository: oci://registry-1.docker.io/bitnamicharts
-  version: 22.0.7
+  version: 28.3.20
 - name: kafka
   repository: oci://registry-1.docker.io/bitnamicharts
   version: 32.4.3
@@ -14,5 +14,5 @@ dependencies:
 - name: clickhouse
   repository: oci://registry-1.docker.io/bitnamicharts
   version: 9.4.4
-digest: sha256:6c8fde09a7cd1cf4f279ab0654d2b07ba0daf69298dc1811392c74b0eca933c9
-generated: "2026-11-04T07:51:42.646693+01:00"
+digest: sha256:917b9fc6cf9c834915c01316db1a19eb7ab1064f2465fe86b30fb5b3f23cae80
+generated: "2026-12-08T12:00:05.094158292Z"
